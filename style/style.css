@@ -5,9 +5,8 @@
 
 body{
     margin: 0;
-
-    background-color: #fffff9;
-    color: #1f2937;
+    background-color: #121715;
+    color: #d5ded8;
 
     font-family: Arial, Helvetica, sans-serif;
     font-size: 16px;
@@ -15,11 +14,11 @@ body{
 }
 
 h2, h3{
-    color: #123a63;
+    color: #a3bda9;
 }
 
 h1{
-    color:cornflowerblue;
+    color: #8fb99b;
     font-size: 38px;
     margin-bottom: 10px;
 }
@@ -33,7 +32,7 @@ h3{
 }
 
 a{
-    color: blue;
+    color: #9bbda5;
 }
 
 .container{
@@ -44,14 +43,14 @@ a{
 }
 
 .cabecalho{
-    background-color: #123a63;
-    color: white;
+    background-color: #1b2921;
+    color: #e2eae4;
     padding: 30px 0;
 }
 
 .etiqueta{
     margin-bottom: 5px;
-    color: cadetblue;
+    color: #9bb9a2;
     font-size: 13px;
     font-weight: bold;
     letter-spacing: 2px;
@@ -65,26 +64,29 @@ a{
     margin: 20px 0 0;
     padding: 0;
     list-style: none;
+
 }
 
 .menu-lista li{
     display: inline-block;
     margin-right: 8px;
     margin-bottom: 8px;
+    transition: 1s;
+
 }
 
 .menu-link{
     display: inline-block;
     padding: 8px 12px;
-    background-color: cornflowerblue;
-    color: white;
-    border: 1px solid cornflowerblue;
+    background-color: #344e3d;
+    color: #edf3ee;
+    border: 1px solid #52735b;
     border-radius: 5px;
 
 }
 
 a:hover{
-    color: blueviolet;
+    color: #c0d8c5;
 }
 
 .secao{
@@ -94,7 +96,7 @@ a:hover{
 .titulo-secao{
     margin-bottom: 32px;
     padding-left: 12px;
-    border-left: 5px solid #2563eb;
+    border-left: 5px solid #62866b;
     border-radius: 5px;
 }
 
@@ -105,10 +107,11 @@ a:hover{
 
 .card{
     padding: 24px;
-    background-color: white;
-    border: 1px solid #d8e0e8;
+    background-color: #202a24;
+    border: 1px solid #39483e;
     border-radius: 10px;
-    box-shadow: 0 10px 30px rgba(20, 45, 70, 0.08);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    
 }
 
 .lista-tecnologias{
@@ -121,9 +124,10 @@ a:hover{
 
 .lista-tecnologias li{
     padding: 10px 14px;
-    background-color: #fff;
+    background-color: #26352b;
+    color: #d5e2d8;
     display: inline-block;
-    border: 1px solid #d8e0e8;
+    border: 1px solid #465d4b;
     border-radius: 999px;
 }
 
