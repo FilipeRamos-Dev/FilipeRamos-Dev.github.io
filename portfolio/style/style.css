@@ -1,0 +1,159 @@
+*{
+    box-sizing: border-box;
+    
+}
+
+@font-face{
+    font-family: pearlington;
+    src: url(../fontes/Pearlington\ Fragrances.ttf);
+}
+
+body{
+    margin: 0;
+    background-color: #121715;
+    color: #d5ded8;
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+h2, h3{
+    color: #a3bda9;
+}
+
+h1{
+    color: #8fb99b;
+    font-size: 50px;
+    margin-bottom: 10px;
+    font-family: pearlington;
+}
+
+h2{
+    font-size: 26px;
+}
+
+h3{
+    font-size: 20px;
+}
+
+a{
+    color: #9bbda5;
+}
+
+.container{
+    width: 90%;
+    max-width: 1000px;
+
+    margin: 0 auto;
+}
+
+.cabecalho{
+    background-color: #1b2921;
+    color: #e2eae4;
+    padding: 30px 0;
+}
+
+.etiqueta{
+    margin-bottom: 5px;
+    color: #9bb9a2;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.subtitulo{
+    max-width: 700px;
+}
+
+.menu-lista{
+    margin: 20px 0 0;
+    padding: 0;
+    list-style: none;
+
+}
+
+.menu-lista li{
+    display: inline-block;
+    margin-right: 8px;
+    margin-bottom: 8px;
+    transition: 1s;
+
+}
+
+.menu-link{
+    display: inline-block;
+    padding: 8px 12px;
+    background-color: #344e3d;
+    color: #edf3ee;
+    border: 1px solid #52735b;
+    border-radius: 5px;
+
+}
+
+a:hover{
+    color: #c0d8c5;
+}
+
+.secao{
+    margin: 72px;
+}
+
+.titulo-secao{
+    margin-bottom: 32px;
+    padding-left: 12px;
+    border-left: 5px solid #62866b;
+    border-radius: 10px;
+    background-color: #102115;
+}
+
+.grade-cards{
+    
+    display: grid;
+    gap: 24px;
+}
+
+.card{
+    padding: 24px;
+    background-color: #202a24;
+    border: 1px solid #39483e;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    
+}
+
+.lista-tecnologias{
+    display: inline-block;
+    gap: 12px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.lista-tecnologias li{
+    padding: 10px 14px;
+    background-color: #26352b;
+    color: #d5e2d8;
+    display: inline-block;
+    border: 1px solid #465d4b;
+    border-radius: 999px;
+}
+
+.rodape{
+    margin-top: 40px;
+    padding: 25px;
+    text-align: center;
+}
+
+.rodape-anddress{
+    font-style: normal;
+}
+
+code, pre{
+    font-family: Consolas, "Courier New", monospace;
+}
+
+img{
+    border-radius: 20px;    
+}
+

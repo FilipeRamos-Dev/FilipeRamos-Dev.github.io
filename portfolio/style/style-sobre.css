@@ -1,0 +1,34 @@
+.tabela-conhecimentos{
+    width: 100%;
+    border: 1px solid black;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+.tabela-conhecimentos caption{
+    margin-bottom: 10px;
+    font-weight: bold;
+    text-align: left;
+}
+
+.tabela-conhecimentos th, .tabela-conhecimentos td{
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    text-align: left;
+}
+
+.tabela-conhecimentos thead{
+    background-color: #dbeafe;
+}
+
+.tabela-conhecimentos tfoot{
+    background-color: #f1f5f9;
+}
+
+.secao{
+    margin: 25px 0;
+    padding: 24px;
+    background-color: white;
+    border: 1px solid #dbe2ea;
+    border-radius: 8px;
+}
